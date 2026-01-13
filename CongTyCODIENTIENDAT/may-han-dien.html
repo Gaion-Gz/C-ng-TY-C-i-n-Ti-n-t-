@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Máy Hàn Điện - CƠ ĐIỆN TIẾN ĐẠT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tech-run">
+        <marquee behavior="scroll" direction="left">
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT: Mr Hân - 0918 737 546</span>
+        </marquee>
+    </div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" >Trang chủ</a></li>
+                    <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                    <li><a href="san-pham.html"class="active">Sản phẩm</a></li>
+                    <li><a href="canh-bao.html">Cảnh báo hàng giả</a></li>
+                    <li><a href="ho-tro.html">Hỗ trợ kỹ thuật</a></li>
+                    <li><a href="dai-ly.html">Đại lý</a></li>
+                    <li><a href="lien-he.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div style="display:flex; align-items:center; gap:15px">
+                
+                <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Chế độ Sáng/Tối">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="theme-btn cart-btn-wrap" onclick="openCartModal()" title="Xem giỏ hàng" style="position: relative;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+
+    <div id="user-info" style="display: none; align-items: center; gap: 10px;">
+        <span style="color: var(--text-main); font-weight: bold; font-family: 'Rajdhani'">Chào, <span id="username-display">User</span></span>
+        <button onclick="handleLogout()" class="theme-btn" title="Đăng xuất"><i class="fas fa-sign-out-alt"></i></button>
+    </div>
+
+                <a href="tel:0903988618" class="btn-glow">
+                    <i class="fas fa-phone-alt"></i> 0903 988 618
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>MÁY BIẾN THẾ HÀN (MÁY HÀN CƠ)</h1>
+            <div class="breadcrumb"><a href="index.html">TRANG CHỦ</a> / <a href="san-pham.html">SẢN PHẨM</a> / <span>MÁY HÀN ĐIỆN</span></div>
+        </div>
+    </section>
+
+    <section class="shop-section">
+        <div class="container shop-container">
+            <aside class="sidebar">
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">DANH MỤC</h3>
+                    <ul class="cat-list">
+                        <li><a href="may-han-dien-tu.html">Máy Hàn Điện Tử</a></li>
+                         <li><a href="may-khoan.html">Máy Khoan Bàn</a></li>
+                        <li><a href="dong-co-keo.html">Động Cơ Kéo</a></li>
+                        <li><a href="may-bom-nuoc.html">Máy Bơm Nước</a></li>                      
+                        <li><a href="may-han-dien.html" style="color:var(--primary); font-weight:bold;">Máy Hàn Điện <i class="fas fa-check"></i></a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <main class="shop-content">
+                <div class="product-grid">
+                    
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/1-product_lb1.png" alt="MÁY HÀN 160A"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 160A (DÂY ĐỒNG - ĐIỆN 220V)</a>
+                            <p class="prod-model">MODEL: HĐ-160Đ</p>
+                            <div class="prod-meta"><span class="prod-price">6,102,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/9-product_lb9.png" alt="MÁY HÀN 200A"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 200A (DÂY ĐỒNG - ĐIỆN 220V)</a>
+                            <p class="prod-model">MODEL: HĐ-200Đ</p>
+                            <div class="prod-meta"><span class="prod-price">7,776,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/9-product_lb9.png" alt="MÁY HÀN 250A"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 250A (DÂY ĐỒNG - ĐIỆN 220V)</a>
+                            <p class="prod-model">MODEL: HĐ-250Đ</p>
+                            <div class="prod-meta"><span class="prod-price">10,044,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/11-product_l11.jpg" alt="MÁY HÀN 250A/380V"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 250A/380V (DÂY ĐỒNG - 220V/380V)</a>
+                            <p class="prod-model">MODEL: HĐ-250Đ/380V</p>
+                            <div class="prod-meta"><span class="prod-price">Liên hệ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/12-product_l12.jpg" alt="MÁY HÀN 250A/440V"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 250A/440V (DÂY ĐỒNG - 220V/380V/440V)</a>
+                            <p class="prod-model">MODEL: HĐ-250Đ/440V</p>
+                            <div class="prod-meta"><span class="prod-price">10,476,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/13-product_l13.jpg" alt="MÁY HÀN 300A"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 300A (DÂY ĐỒNG - ĐIỆN 220V)</a>
+                            <p class="prod-model">MODEL: HĐ-300Đ</p>
+                            <div class="prod-meta"><span class="prod-price">12,852,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/14-product_l14.jpg" alt="MÁY HÀN 300A/380V"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 300A/380V (DÂY ĐỒNG - ĐIỆN 380V)</a>
+                            <p class="prod-model">MODEL: HĐ-300Đ/380V</p>
+                            <div class="prod-meta"><span class="prod-price">Liên hệ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/15-product_lb15.jpg" alt="MÁY HÀN 300A/440V"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 300A/440V (DÂY ĐỒNG - 220V/380V/440V)</a>
+                            <p class="prod-model">MODEL: HĐ-300Đ/380V</p>
+                            <div class="prod-meta"><span class="prod-price">13,608,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/16-18-may-han-400.jpg" alt="MÁY HÀN 400A"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 400A (DÂY ĐỒNG - ĐIỆN 220V)</a>
+                            <p class="prod-model">MODEL: HĐ-400Đ</p>
+                            <div class="prod-meta"><span class="prod-price">15,012,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/17-may-han-400-3.jpg" alt="MÁY HÀN 400A/380V"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 400A/380V (DÂY ĐỒNG - 220V/380V)</a>
+                            <p class="prod-model">MODEL: HĐ-400Đ</p>
+                            <div class="prod-meta"><span class="prod-price">Liên hệ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/18-18-may-han-400.jpg" alt="MÁY HÀN 400A/440V"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 400A/440V (DÂY ĐỒNG - 220V/380V/440V)</a>
+                            <p class="prod-model">MODEL: HĐ-400Đ/440V</p>
+                            <div class="prod-meta"><span class="prod-price">15,444,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                    <div class="prod-card">
+                        <div class="prod-img"><img src="https://codientiendat.com/images/product/19-may-han-bien-the-tien-dat-500A.jpg" alt="MÁY HÀN 500A"></div>
+                        <div class="prod-info">
+                            <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN TIẾN ĐẠT 500A/380 (DÂY ĐỒNG - ĐIỆN 380V)</a>
+                            <p class="prod-model">MODEL: HĐ-500Đ/3800V</p>
+                            <div class="prod-meta"><span class="prod-price">16,632,000 VNĐ</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <div class="logo" style="margin-bottom: 20px;"><i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span></div>
+                <p>Công Ty TNHH Sản Xuất Và Thương Mại CƠ ĐIỆN TIẾN ĐẠT.</p>
+                <div style="margin-top:20px;"><img src="http://online.gov.vn/Content/EndUser/LogoCCDVSaleNoti/logoSaleNoti.png" width="150" alt="BCT"></div>
+            </div>
+            <div class="footer-col">
+                <h4>LIÊN HỆ</h4>
+                <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><div><span>Văn Phòng:</span> 151 Lê Thị Riêng, P. Bến Thành, Q.1</div></div>
+            </div>
+            <div class="footer-col">
+                <h4>HOTLINE</h4>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Ms Thảo (KD)</span> 0902 554 408</div></div>
+            </div>
+        </div>
+        <div class="copyright">© 2023 CÔNG TY TNHH CƠ ĐIỆN TIẾN ĐẠT.</div>
+    </footer>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img"><img id="modal-img-src" src="" alt="Sản phẩm"></div>
+                <div class="modal-info">
+                    <h3 id="modal-title">TÊN SẢN PHẨM</h3>
+                    <p id="modal-price" class="price">0 ₫</p>
+                    <div class="quantity-control"><span>Số lượng:</span><input type="number" id="modal-quantity" value="1" min="1" max="10"></div>
+                    <div class="modal-actions"><button class="btn-add-cart" onclick="addToCart()"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content" style="max-width: 800px;">
+            <span class="close-modal" onclick="closeCartModal()">&times;</span>
+            <div class="cart-header"><h3><i class="fas fa-shopping-bag"></i> GIỎ HÀNG</h3></div>
+            <div id="cart-items-container" class="cart-body"><p class="empty-cart">Giỏ hàng trống.</p></div>
+            <div class="cart-footer">
+                <div class="cart-total"><span>Tổng cộng:</span><span id="cart-total-price">0 ₫</span></div>
+                <div class="modal-actions"><button class="btn-add-cart" onclick="closeCartModal()">Tiếp tục</button><button class="btn-buy-now" onclick="checkout()">Thanh toán</button></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

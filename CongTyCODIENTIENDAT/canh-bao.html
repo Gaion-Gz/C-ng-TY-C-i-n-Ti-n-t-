@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cảnh Báo Hàng Giả - CƠ ĐIỆN TIẾN ĐẠT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tech-run">
+        <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT MÁY HÀN: Mr Hân - 0918 737 546</span>
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT MÁY CẮT SẮT: Mr Ben - 0913 600 984</span>
+            <span><i class="fas fa-tools"></i> HỖ TRỢ ĐỘNG CƠ: Mr Trung - 0965 591 262</span>
+        </marquee>
+    </div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                    <li><a href="san-pham.html">Sản phẩm</a></li>
+                    <li><a href="canh-bao.html" class="active">Cảnh báo hàng giả</a></li>
+                    <li><a href="ho-tro.html">Hỗ trợ kỹ thuật</a></li>
+                    <li><a href="dai-ly.html">Đại lý</a></li>
+                    <li><a href="lien-he.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div style="display:flex; align-items:center; gap:15px">
+
+                
+                <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Chế độ Sáng/Tối">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="theme-btn cart-btn-wrap" onclick="openCartModal()" title="Xem giỏ hàng" style="position: relative;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+
+
+                <a href="tel:0903988618" class="btn-glow"><i class="fas fa-phone-alt"></i> 0903 988 618</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>CẢNH BÁO HÀNG GIẢ</h1>
+            <div class="breadcrumb"><a href="index.html">TRANG CHỦ</a> / <span style="color:var(--primary)">CẢNH BÁO</span></div>
+        </div>
+    </section>
+
+    <section class="warning-section">
+        <div class="container warning-content">
+            
+            <div class="alert-box">
+                <h3><i class="fas fa-exclamation-triangle"></i> THÔNG BÁO KHẨN CẤP</h3>
+                <p>Hiện nay Công ty <strong>CHƯA MỞ BẤT CỨ CHI NHÁNH NÀO TẠI CÁC TỈNH THÀNH</strong>. Vậy, mọi tổ chức tự xưng là Chi nhánh của Công ty Cơ Điện Tiến Đạt đều là <strong>GIẢ DANH</strong>.</p>
+                <p style="margin-top:10px; color:#ccc; font-style:italic">Quý khách hàng hãy cảnh giác khi mua hàng "Tiến Đạt giá rẻ" qua mạng hoặc hàng trôi nổi không rõ nguồn gốc.</p>
+            </div>
+
+            <p>Quý khách khi mua hàng Tiến Đạt cần thẩm tra kỹ nguồn gốc, không nên chỉ căn cứ vào nhãn mác, địa chỉ cũng như kiểu dáng vì có thể mua nhầm hàng giả. Tốt nhất nên mua tại hệ thống đại lý chính thức đăng tải tại website: <em>codientiendat.com.vn</em>, <em>codientiendat.com</em>.</p>
+
+            <h3 class="section-title-sm">CÁCH PHÂN BIỆT MÁY HÀN 200A</h3>
+            <p style="margin-bottom: 20px;">Chúng tôi phát hiện trên thị trường có máy hàn 200A đồng giả với kiểu dáng rất khó phân biệt. Dưới đây là các đặc điểm nhận diện:</p>
+            
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th width="10%">STT</th>
+                        <th width="45%">HÀNG THẬT CÔNG TY</th>
+                        <th width="45%">HÀNG GIẢ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td align="center">1</td>
+                        <td>Trên nắp thùng có dập chữ nổi và Logo: <span class="text-success">"CƠ ĐIỆN TIẾN ĐẠT"</span></td>
+                        <td>Trên nắp thùng <span class="text-danger">KHÔNG</span> có dập chữ nổi và Logo</td>
+                    </tr>
+                    <tr>
+                        <td align="center">2</td>
+                        <td>Trên vô lăng có dập nổi dấu chỉ chiều quay: mũi tên, cộng, trừ</td>
+                        <td>Trên vô lăng <span class="text-danger">KHÔNG</span> có dập nổi dấu chỉ chiều quay</td>
+                    </tr>
+                    <tr>
+                        <td align="center">3</td>
+                        <td>Cuộn dây sơ cấp quấn bằng <span class="text-success">DÂY ĐỒNG DẸP</span></td>
+                        <td>Cuộn dây sơ cấp quấn bằng <span class="text-danger">DÂY ĐỒNG TRÒN</span></td>
+                    </tr>
+                    <tr>
+                        <td align="center">4</td>
+                        <td>Ở dưới máy có lắp <span class="text-success">TẤM NHỰA CHẮN BỤI</span> kim loại hút vào dây quấn</td>
+                        <td>Ở dưới máy để <span class="text-danger">TRỐNG KHÔNG</span>, không có tấm nhựa che bụi</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 class="section-title-sm">DẤU HIỆU NHẬN BIẾT (ÁP DỤNG TỪ 2016)</h3>
+            <p style="margin-bottom: 20px;">Để tránh thiệt hại cho khách hàng, Công Ty Cơ Điện Tiến Đạt công bố những dấu hiệu đặc biệt để nhận biết hàng chính hãng:</p>
+
+            <ul class="check-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Bulong có chữ "TĐ"</strong><br>
+                        Tất cả bulong sử dụng trên nắp thùng máy hàn đều có chữ "TĐ" (Trừ dòng máy 160A - 200A).
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Nắp thùng dập nổi</strong><br>
+                        Nắp thùng máy hàn có Logo và chữ nổi "co dien tien dat".
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Hai mặt hông dập nổi</strong><br>
+                        Hai mặt hông thùng máy hàn có chữ nổi "co dien tien dat" (Trừ dòng máy 160A - 200A).
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Mặt trước dập nổi</strong><br>
+                        Mặt trước của thùng máy hàn có Logo và chữ nổi "co dien tien dat".
+                    </div>
+                </li>
+            </ul>
+
+            <div class="alert-box" style="border-color: var(--primary); background: rgba(255,102,0,0.1); color: #ccc;">
+                <h3 style="color: var(--primary)"><i class="fas fa-shield-alt"></i> KHUYẾN CÁO</h3>
+                <p>Rất mong các đại lý và khách hàng phối hợp với Công Ty sớm phát hiện các điểm bán hàng giả tại địa phương để chúng tôi có biện pháp xử lý. Mọi hành vi làm hàng giả và bán hàng giả sản phẩm Cơ Điện Tiến Đạt sẽ bị truy tố trước pháp luật.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <div class="logo" style="margin-bottom: 20px;"><i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span></div>
+                <p>Công Ty TNHH Sản Xuất Và Thương Mại CƠ ĐIỆN TIẾN ĐẠT. Đơn vị hàng đầu trong lĩnh vực cơ điện.</p>
+                <div style="margin-top:20px;"><img src="http://online.gov.vn/Content/EndUser/LogoCCDVSaleNoti/logoSaleNoti.png" width="150" alt="BCT"></div>
+            </div>
+            <div class="footer-col">
+                <h4>LIÊN HỆ</h4>
+                <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><div><span>Văn Phòng:</span> 151 Lê Thị Riêng, P. Bến Thành, Q.1</div></div>
+                <div class="footer-contact-item"><i class="fas fa-industry"></i><div><span>Xưởng SX:</span> 361 Tân Hòa Đông, P. Bình Trị Đông, Q. Bình Tân</div></div>
+                <div class="footer-contact-item"><i class="fas fa-envelope"></i><div>codientiendat96@gmail.com</div></div>
+            </div>
+            <div class="footer-col">
+                <h4>CHÍNH SÁCH</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Chính sách chung</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Chính sách bảo hành</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Vận chuyển & Giao nhận</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Bảo mật thông tin</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HOTLINE HỖ TRỢ</h4>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Ms Thảo (KD)</span> 0902 554 408</div></div>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Mr Khương (KT)</span> 0779 267 551</div></div>
+            </div>
+        </div>
+        <div class="copyright">© 2023 CÔNG TY TNHH CƠ ĐIỆN TIẾN ĐẠT. All Rights Reserved.</div>
+    </footer>
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modal-img-src" src="" alt="Sản phẩm">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title">TÊN SẢN PHẨM</h3>
+                    <p id="modal-price" class="price">0 ₫</p>
+                    <p class="desc">Sản phẩm chính hãng Cơ Điện Tiến Đạt. Bảo hành 12 tháng. Hỗ trợ kỹ thuật trọn đời.</p>
+                    <div class="quantity-control">
+                        <span>Số lượng:</span>
+                        <input type="number" id="modal-quantity" value="1" min="1" max="10">
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-add-cart" onclick="addToCart()"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button>
+                        <button class="btn-buy-now" onclick="alert('Chức năng đang cập nhật!')"><i class="fas fa-check"></i> Mua ngay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content" style="max-width: 800px;">
+            <span class="close-modal" onclick="closeCartModal()">&times;</span>
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-bag"></i> GIỎ HÀNG CỦA BẠN</h3>
+            </div>
+            <div id="cart-items-container" class="cart-body">
+                <p class="empty-cart">Giỏ hàng đang trống.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Tổng cộng:</span>
+                    <span id="cart-total-price">0 ₫</span>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-add-cart" onclick="closeCartModal()">Tiếp tục xem</button>
+                    <button class="btn-buy-now" onclick="checkout()">Thanh toán ngay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Đại Lý - CƠ ĐIỆN TIẾN ĐẠT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tech-run">
+        <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();">
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT MÁY HÀN: Mr Hân - 0918 737 546</span>
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT MÁY CẮT SẮT: Mr Ben - 0913 600 984</span>
+            <span><i class="fas fa-tools"></i> HỖ TRỢ ĐỘNG CƠ: Mr Trung - 0965 591 262</span>
+        </marquee>
+    </div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                    <li><a href="san-pham.html">Sản phẩm</a></li>
+                    <li><a href="canh-bao.html">Cảnh báo hàng giả</a></li>
+                    <li><a href="ho-tro.html">Hỗ trợ kỹ thuật</a></li>
+                    <li><a href="dai-ly.html" class="active">Đại lý</a></li>
+                    <li><a href="lien-he.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div style="display:flex; align-items:center; gap:15px">
+
+                
+                <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Chế độ Sáng/Tối">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="theme-btn cart-btn-wrap" onclick="openCartModal()" title="Xem giỏ hàng" style="position: relative;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+
+
+                <a href="tel:0903988618" class="btn-glow"><i class="fas fa-phone-alt"></i> 0903 988 618</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>HỆ THỐNG PHÂN PHỐI</h1>
+            <div class="breadcrumb"><a href="index.html">TRANG CHỦ</a> / <span style="color:var(--primary)">ĐẠI LÝ</span></div>
+        </div>
+    </section>
+
+    <section class="dealer-section">
+        <div class="container">
+            <div class="dealer-top-grid">
+                
+                <div class="dealer-info">
+                    <h3>VĂN PHÒNG ĐẠI DIỆN</h3>
+                    <p>151 Lê Thị Riêng, Phường Bến Thành, Quận 1, Thành phố Hồ Chí Minh</p>
+                    <p>(028) 54076745</p>
+                    <p>codientiendat96@gmail.com</p>
+                    <a href="#map"><i class="fas fa-map-marked-alt"></i> Xem bản đồ</a>
+
+                    <h3>XƯỞNG SẢN XUẤT</h3>
+                    <p>361 Tân Hòa Đông Phường Bình Trị Đông, Quận Bình Tân, Tp.HCM</p>
+                    <p>(028)38776487 - 54076744</p>
+                    <p>FAX: (028)54070618</p>
+                    <p>codientiendat96@gmail.com</p>
+                    <a href="#map"><i class="fas fa-map-marked-alt"></i> Xem bản đồ</a>
+                </div>
+
+                <div class="dealer-search">
+                    <div class="dealer-search-box">
+                        <h2>Tìm kiếm đại lý</h2>
+                        <p style="margin-bottom: 15px; color:#aaa;">Chọn tỉnh thành và nhấn nút tìm kiếm:</p>
+                        
+                        <form action="#" onsubmit="event.preventDefault(); searchAgent();">
+                            <select class="search-control" id="citySelect">
+                                <option value="">-- Chọn Tỉnh/Thành phố --</option>
+                                
+                                <optgroup label="Miền Bắc">
+                                    <option value="hanoi">Hà Nội</option>
+                                    <option value="haiduong">Hải Dương</option>
+                                    <option value="haiphong">Hải Phòng</option>
+                                    <option value="namdinh">Nam Định</option>
+                                    <option value="ninhbinh">Ninh Bình</option>
+                                    <option value="thaibinh">Thái Bình</option>
+                                </optgroup>
+
+                                <optgroup label="Miền Trung">
+                                    <option value="thanhhoa">Thanh Hóa</option>
+                                    <option value="nghean">Nghệ An (TP. Vinh)</option>
+                                    <option value="quangbinh">Quảng Bình</option>
+                                    <option value="quangngai">Quảng Ngãi</option>
+                                    <option value="tuyhoa">Phú Yên (Tuy Hòa)</option>
+                                    <option value="phanrang">Ninh Thuận (Phan Rang)</option> <option value="nhatrang">Khánh Hòa (Nha Trang)</option>
+                                    <option value="phanthiet">Bình Thuận (Phan Thiết)</option>
+                                </optgroup>
+
+                                <optgroup label="Tây Nguyên">
+                                    <option value="buonmethuot">Đắk Lắk (Buôn Mê Thuột)</option>
+                                    <option value="lamdong">Lâm Đồng (Đức Trọng)</option>
+                                    <option value="baoloc">Lâm Đồng (Bảo Lộc)</option>
+                                </optgroup>
+
+                                <optgroup label="Miền Nam">
+                                    <option value="tphcm">TP. Hồ Chí Minh</option>
+                                    <option value="dongxoai">Bình Phước (Đồng Xoài)</option>
+                                    <option value="tayninh">Tây Ninh</option>
+                                    <option value="honai">Đồng Nai (Hố Nai)</option>
+                                    <option value="vungtau">Bà Rịa - Vũng Tàu (TP. Vũng Tàu)</option>
+                                    <option value="baria">Bà Rịa - Vũng Tàu (TP. Bà Rịa)</option>
+                                    <option value="mytho">Tiền Giang (Mỹ Tho)</option>
+                                    <option value="vinhlong">Vĩnh Long</option>
+                                    <option value="travinh">Trà Vinh</option>
+                                    <option value="cantho">Cần Thơ</option>
+                                    <option value="soctrang">Sóc Trăng</option>
+                                    <option value="baclieu">Bạc Liêu</option>
+                                    <option value="camau">Cà Mau</option>
+                                    <option value="rachgia">Kiên Giang (Rạch Giá)</option>
+                                    <option value="longxuyen">An Giang (Long Xuyên)</option>
+                                    <option value="chaudoc">An Giang (Châu Đốc)</option>
+                                    <option value="tinhbien">An Giang (Tịnh Biên)</option>
+                                </optgroup>
+                            </select>
+                            
+                            <button type="button" onclick="searchAgent()" class="btn-primary-gradient" style="width:100%; border:none; margin-top:15px; cursor:pointer;">
+                                <i class="fas fa-search"></i> TÌM KIẾM
+                            </button>
+                        </form>
+
+                        <div id="agentResults" class="search-results-container">
+                            <div class="no-result">Vui lòng chọn khu vực để xem danh sách đại lý.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="map" class="map-wrapper" style="height: 450px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.6643666632483!2d106.6097893148007!3d10.759917992332657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752c4961555555%3A0x1234567890abcdef!2s361%20T%C3%A2n%20H%C3%BA%20%C4%90%C3%B4ng!5e0!3m2!1svi!2s!4v1625123456789!5m2!1svi!2s" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <div class="logo" style="margin-bottom: 20px;"><i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span></div>
+                <p>Công Ty TNHH Sản Xuất Và Thương Mại CƠ ĐIỆN TIẾN ĐẠT. Đơn vị hàng đầu trong lĩnh vực cơ điện.</p>
+                <div style="margin-top:20px;"><img src="http://online.gov.vn/Content/EndUser/LogoCCDVSaleNoti/logoSaleNoti.png" width="150" alt="BCT"></div>
+            </div>
+            <div class="footer-col">
+                <h4>LIÊN HỆ</h4>
+                <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><div><span>Văn Phòng:</span> 151 Lê Thị Riêng, P. Bến Thành, Q.1</div></div>
+                <div class="footer-contact-item"><i class="fas fa-industry"></i><div><span>Xưởng SX:</span> 361 Tân Hòa Đông, P. Bình Trị Đông, Q. Bình Tân</div></div>
+                <div class="footer-contact-item"><i class="fas fa-envelope"></i><div>codientiendat96@gmail.com</div></div>
+            </div>
+            <div class="footer-col">
+                <h4>CHÍNH SÁCH</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Chính sách chung</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Chính sách bảo hành</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Vận chuyển & Giao nhận</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Bảo mật thông tin</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HOTLINE HỖ TRỢ</h4>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Ms Thảo (KD)</span> 0902 554 408</div></div>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Mr Khương (KT)</span> 0779 267 551</div></div>
+            </div>
+        </div>
+        <div class="copyright">© 2023 CÔNG TY TNHH CƠ ĐIỆN TIẾN ĐẠT. All Rights Reserved.</div>
+    </footer>
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modal-img-src" src="" alt="Sản phẩm">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title">TÊN SẢN PHẨM</h3>
+                    <p id="modal-price" class="price">0 ₫</p>
+                    <p class="desc">Sản phẩm chính hãng Cơ Điện Tiến Đạt. Bảo hành 12 tháng. Hỗ trợ kỹ thuật trọn đời.</p>
+                    <div class="quantity-control">
+                        <span>Số lượng:</span>
+                        <input type="number" id="modal-quantity" value="1" min="1" max="10">
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-add-cart" onclick="addToCart()"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button>
+                        <button class="btn-buy-now" onclick="alert('Chức năng đang cập nhật!')"><i class="fas fa-check"></i> Mua ngay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content" style="max-width: 800px;">
+            <span class="close-modal" onclick="closeCartModal()">&times;</span>
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-bag"></i> GIỎ HÀNG CỦA BẠN</h3>
+            </div>
+            <div id="cart-items-container" class="cart-body">
+                <p class="empty-cart">Giỏ hàng đang trống.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Tổng cộng:</span>
+                    <span id="cart-total-price">0 ₫</span>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-add-cart" onclick="closeCartModal()">Tiếp tục xem</button>
+                    <button class="btn-buy-now" onclick="checkout()">Thanh toán ngay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

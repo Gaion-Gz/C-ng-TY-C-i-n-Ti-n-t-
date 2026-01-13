@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CƠ ĐIỆN TIẾN ĐẠT - Trang Chủ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="tech-run">
+        <marquee behavior="scroll" direction="left">
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT MÁY HÀN: Mr Hân - 0918 737 546</span>
+            <span><i class="fas fa-tools"></i> HỖ TRỢ KỸ THUẬT MÁY CẮT SẮT: Mr Ben - 0913 600 984</span>
+            <span><i class="fas fa-tools"></i> HỖ TRỢ ĐỘNG CƠ: Mr Trung - 0965 591 262</span>
+        </marquee>
+    </div>
+
+    <header>
+        <div class="container header-inner">
+            <div class="logo">
+                <i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span>
+            </div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Trang chủ</a></li>
+                    <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                    <li><a href="san-pham.html">Sản phẩm</a></li>
+                    <li><a href="canh-bao.html">Cảnh báo hàng giả</a></li>
+                    <li><a href="ho-tro.html">Hỗ trợ kỹ thuật</a></li>
+                    <li><a href="dai-ly.html">Đại lý</a></li>
+                    <li><a href="lien-he.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div style="display:flex; align-items:center; gap:15px">
+                
+                <button id="theme-toggle" class="theme-btn" onclick="toggleTheme()" title="Chế độ Sáng/Tối">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="theme-btn cart-btn-wrap" onclick="openCartModal()" title="Xem giỏ hàng" style="position: relative;">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </button>
+                
+
+    <div id="user-info" style="display: none; align-items: center; gap: 10px;">
+        <span style="color: var(--text-main); font-weight: bold; font-family: 'Rajdhani'">Chào, <span id="username-display">User</span></span>
+        <button onclick="handleLogout()" class="theme-btn" title="Đăng xuất"><i class="fas fa-sign-out-alt"></i></button>
+    </div>
+
+                <a href="tel:0903988618" class="btn-glow">
+                    <i class="fas fa-phone-alt"></i> 0903 988 618
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="hero-badge">SINCE 1996</span>
+                <h1>SỨC MẠNH CÔNG NGHIỆP VIỆT NAM</h1>
+                <p>Tiên phong trong lĩnh vực sản xuất Máy hàn điện, Máy khoan, Motor và thiết bị cơ điện. Chất lượng đạt chuẩn ISO 9001:2008.</p>
+                <a href="san-pham.html" class="btn-primary-gradient">KHÁM PHÁ NGAY <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="hero-image">
+                <img src="https://codientiendat.com/images/product/image_sc310.png" alt="Máy Hàn Tiến Đạt">
+            </div>
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="container">
+            <div class="section-header" data-text="CATEGORIES">
+                <h2>DANH MỤC SẢN PHẨM</h2>
+            </div>
+            <div class="cat-grid">
+                <div class="cat-card">
+                    <div class="cat-icon-box"><img src="https://cdn-icons-png.flaticon.com/512/2900/2900729.png" alt="Motor"></div>
+                    <h3 class="cat-title">Động Cơ Kéo</h3>
+                    <p class="cat-desc">Vỏ gang đúc siêu bền</p>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-box"><img src="https://cdn-icons-png.flaticon.com/512/911/911409.png" alt="Bom"></div>
+                    <h3 class="cat-title">Máy Bơm Nước</h3>
+                    <p class="cat-desc">Cánh đồng, cốt Inox</p>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-box"><img src="https://cdn-icons-png.flaticon.com/512/3659/3659952.png" alt="May Han"></div>
+                    <h3 class="cat-title">Máy Hàn Điện</h3>
+                    <p class="cat-desc">Fe Silic Nhật bản</p>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon-box"><img src="https://cdn-icons-png.flaticon.com/512/4666/4666495.png" alt="Cat Sat"></div>
+                    <h3 class="cat-title">Máy Cắt Sắt</h3>
+                    <p class="cat-desc">Công suất mạnh mẽ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-box"><h3>25+</h3><p>Năm Kinh Nghiệm</p></div>
+            <div class="stat-box"><h3>63</h3><p>Tỉnh Thành Phân Phối</p></div>
+            <div class="stat-box"><h3>ISO</h3><p>9001:2008</p></div>
+            <div class="stat-box"><h3>24/7</h3><p>Hỗ Trợ Kỹ Thuật</p></div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <div class="section-header" data-text="BEST SELLER">
+                <h2>SẢN PHẨM BÁN CHẠY</h2>
+            </div>
+            <div class="product-grid">
+                <div class="prod-card">
+                    <span class="badge-sale">HOT</span>
+                    <div class="prod-img"><img src="https://codientiendat.com/images/product/product_le28.jpg" alt="Khoan"></div>
+                    <div class="prod-info">
+                        <a href="#" class="prod-title">MÁY KHOAN BÀN 8 TẤC</a>
+                        <div class="prod-meta"><span class="prod-price">4,730,000 ₫</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                    </div>
+                </div>
+                <div class="prod-card">
+                    <div class="prod-img"><img src="https://codientiendat.com/images/product/product_le55.jpg" alt="Cat Sat"></div>
+                    <div class="prod-info">
+                        <a href="#" class="prod-title">BỘ MÁY CẮT LỚN 2HP</a>
+                        <div class="prod-meta"><span class="prod-price">5,610,000 ₫</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                    </div>
+                </div>
+                <div class="prod-card">
+                    <span class="badge-sale">-10%</span>
+                    <div class="prod-img"><img src="https://codientiendat.com/images/product/product_le18.jpg" alt="Bien The"></div>
+                    <div class="prod-info">
+                        <a href="#" class="prod-title">MÁY BIẾN THẾ HÀN 400A</a>
+                        <div class="prod-meta"><span class="prod-price">13,970,000 ₫</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                    </div>
+                </div>
+                <div class="prod-card">
+                    <div class="prod-img"><img src="https://codientiendat.com/images/product/product_le44.jpg" alt="Motor"></div>
+                    <div class="prod-info">
+                        <a href="#" class="prod-title">ĐỘNG CƠ MÀI 1/2HP</a>
+                        <div class="prod-meta"><span class="prod-price">2,090,000 ₫</span><a href="#" class="btn-cart"><i class="fas fa-shopping-cart"></i></a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col footer-about">
+                <div class="logo" style="margin-bottom: 20px;"><i class="fas fa-industry"></i> TIẾN <span>ĐẠT</span></div>
+                <p>Công Ty TNHH Sản Xuất Và Thương Mại CƠ ĐIỆN TIẾN ĐẠT. Đơn vị hàng đầu trong lĩnh vực cơ điện.</p>
+                <div style="margin-top:20px;"><img src="http://online.gov.vn/Content/EndUser/LogoCCDVSaleNoti/logoSaleNoti.png" width="150" alt="BCT"></div>
+            </div>
+            <div class="footer-col">
+                <h4>LIÊN HỆ</h4>
+                <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><div><span>Văn Phòng:</span> 151 Lê Thị Riêng, P. Bến Thành, Q.1, TP.HCM</div></div>
+                <div class="footer-contact-item"><i class="fas fa-industry"></i><div><span>Xưởng SX:</span> 361 Tân Hòa Đông, P. Bình Trị Đông, Q. Bình Tân</div></div>
+                <div class="footer-contact-item"><i class="fas fa-envelope"></i><div>codientiendat96@gmail.com</div></div>
+            </div>
+            <div class="footer-col">
+                <h4>CHÍNH SÁCH</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Chính sách chung</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Chính sách bảo hành</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Vận chuyển & Giao nhận</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Bảo mật thông tin</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HOTLINE HỖ TRỢ</h4>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Ms Thảo (KD)</span> 0902 554 408</div></div>
+                <div class="footer-contact-item"><i class="fas fa-headset"></i><div><span>Mr Khương (KT)</span> 0779 267 551</div></div>
+            </div>
+        </div>
+        <div class="copyright">© 2023 CÔNG TY TNHH CƠ ĐIỆN TIẾN ĐẠT. All Rights Reserved.</div>
+    </footer>
+
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img">
+                    <img id="modal-img-src" src="" alt="Sản phẩm">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modal-title">TÊN SẢN PHẨM</h3>
+                    <p id="modal-price" class="price">0 ₫</p>
+                    <p class="desc">Sản phẩm chính hãng Cơ Điện Tiến Đạt. Bảo hành 12 tháng. Hỗ trợ kỹ thuật trọn đời.</p>
+                    <div class="quantity-control">
+                        <span>Số lượng:</span>
+                        <input type="number" id="modal-quantity" value="1" min="1" max="10">
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-add-cart" onclick="addToCart()"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button>
+                        <button class="btn-buy-now" onclick="alert('Chức năng đang cập nhật!')"><i class="fas fa-check"></i> Mua ngay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content" style="max-width: 800px;">
+            <span class="close-modal" onclick="closeCartModal()">&times;</span>
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-bag"></i> GIỎ HÀNG CỦA BẠN</h3>
+            </div>
+            <div id="cart-items-container" class="cart-body">
+                <p class="empty-cart">Giỏ hàng đang trống.</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Tổng cộng:</span>
+                    <span id="cart-total-price">0 ₫</span>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-add-cart" onclick="closeCartModal()">Tiếp tục xem</button>
+                    <button class="btn-buy-now" onclick="checkout()">Thanh toán ngay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
